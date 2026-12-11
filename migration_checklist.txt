@@ -852,3 +852,4 @@ OPEN, WIKI
 - Town Map markings; roamers shown after consulting Reysh
 - A bump is not a step; map-edge ledges fixed
 - No pause walking the way already faced
+- Unsent victory times go online when the save loads
