@@ -179,7 +179,7 @@ TODO — Misc Small Tweaks (from #Ryan audit)
 [x] Fly Whistle refused while carrying the Bicycle
 [x] Unova dex starts at 000
 [x] Every rod bites 70%; Synchronize sets a roamer's nature
-[x] PC deposit heals; a gift can take a party slot
+[x] A gift can take a party slot when the party is full
 [x] Downpour form follows the weather at once
 [x] Nothing registered as seen before the Pokedex
 [x] Behemoth moves and Dynamax Cannon double against Megas
@@ -853,3 +853,4 @@ OPEN, WIKI
 - A bump is not a step; map-edge ledges fixed
 - No pause walking the way already faced
 - Unsent victory times go online when the save loads
+- PC deposit does not heal: it would break Nuzlocke rules
