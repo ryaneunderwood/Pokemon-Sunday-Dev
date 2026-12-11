@@ -1,6 +1,6 @@
 Pokemon Sunday v17 -> v21 Migration Checklist
 ==============================================
-Last updated: 2026-11-13
+Last updated: 2026-12-11
 
 One line per item, ten words at most. The reasoning behind every one of these
 lived here until 2026-08-11 and is still in this file's git history, and in the
@@ -845,3 +845,10 @@ OPEN, WIKI
 - Paradox now half of the model's encounters; roamer-linked keep 1%
 - Fetid Freeze poisons 33% of the time
 - Z Megas: Absol Sharpness, Garchomp Levitate, Lucario Aura Guard
+- v22 battle fixes brought back: moves, abilities, items, AI
+- Cry Volume option
+- Mart: unaffordable prices red, sell price shown
+- Pokedex: shiny forms, search across forms, player on Area
+- Town Map markings; roamers shown after consulting Reysh
+- A bump is not a step; map-edge ledges fixed
+- No pause walking the way already faced
